@@ -1,4 +1,20 @@
 ## Changelog
+### 7.4.4
+- Added support for new models : `TextEmbeddingV3Small`, `TextEmbeddingV3Large`, `Gpt_3_5_Turbo_0125`, `Gpt_4_0125_preview`, `Gpt_4_turbo_preview`, `Text_moderation_007`, `Text_moderation_latest`, `Text_moderation_stable`
+- Added optinal dimension and encoding for embedding thanks to @shanepowell
+### 7.4.3
+- Fixed the response format of AudioCreateSpeechRequest.
+- Updated Azure OpenAI version to `2023-12-01-preview`, which now supports dall-e 3.
+- Added the ability to retrieve header values from the base response, such as ratelimit, etc. Please note that this feature is experimental and may change in the future.
+- Semi-Breaking change:
+    - The SDK will now attempt to handle 500 errors and other similar errors from the OpenAI server. Previously, an exception was thrown in such cases. Now, the SDK will try to read the response and return it as an error message. This change provides more visibility to developers and helps them understand the cause of the error.
+### 7.4.2
+- Let's start with breaking changes:
+    - OpenAI has replaced function calling with tools. We have made the necessary changes to our code. This is not a major change; now you just have a wrapper around your function calling, which is named as "tool". The Playground provides an example. Please take a look to see how you can update your code.  
+    This update was completed by @shanepowell. Many thanks to him.
+- Now we support the Vision API, which involves passing message contents to the existing chat method. It is quite easy to use, but documentation was not available in the OpenAI API documentation.  
+This feature was completed by @belaszalontai. Many thanks to them.
+
 ### 7.4.1
 - Added support for "Create Speech" thanks to @belaszalontai / @szabe74 
 ### 7.4.0
