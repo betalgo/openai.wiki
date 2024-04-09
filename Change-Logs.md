@@ -1,4 +1,11 @@
 ## Changelog
+### 8.0.0
+- Added support for .NET 8.0 thanks to @BroMarduk
+- Utilities library updated to work with only .NET 8.0
+### 7.4.7
+- Fixed a bug that was causing binary image to be sent as base64 string, Thanks to @yt3trees
+- Fixed a bug that was blocking CreateCompletionAsStream on some platforms. #331
+- Fixed a bug that was causing an error with multiple tool calls, now we are handling index parameter #493, thanks to @David-Buyer
 ### 7.4.6
 - Fixed *again*🥲 incorrect Model Naming - `moderation` models and `ada embedding 2` model
 ### 7.4.5
