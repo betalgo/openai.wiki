@@ -1,4 +1,6 @@
 ## Changelog
+### 8.0.1
+- Added support for new Models `gpt-4-turbo` and `gpt-4-turbo-2024-04-09` thanks to @ChaseIngersol
 ### 8.0.0
 - Added support for .NET 8.0 thanks to @BroMarduk
 - Utilities library updated to work with only .NET 8.0
