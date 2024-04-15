@@ -1,4 +1,6 @@
 ##  Pages 
+[Feature-Availability](Feature-Availability)
+
 ### Getting Started
 * [Init](Init)
 * [Models Explained](Models-explained)
