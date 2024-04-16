@@ -21,9 +21,9 @@
 | GET /v1/fine_tuning/jobs/{fine_tuning_job_id}/events               | listFineTuningEvents         | ✅      | ✅     |
 | POST /v1/fine_tuning/jobs/{fine_tuning_job_id}/cancel              | cancelFineTuningJob          | ✅      | ✅     |
 | GET /v1/fine_tuning/jobs/{fine_tuning_job_id}/checkpoints          | listFineTuningJobCheckpoints | ✅      | ✅     |
-| POST /v1/batches                                                   | createBatch                  | ❌      | ❌     |
-| GET /v1/batches/{batch_id}                                         | retrieveBatch                | ❌      | ❌     |
-| POST /v1/batches/{batch_id}/cancel                                 | cancelBatch                  | ❌      | ❌     |
+| POST /v1/batches                                                   | createBatch                  | ✅      | ✅     |
+| GET /v1/batches/{batch_id}                                         | retrieveBatch                | ✅      | ✅     |
+| POST /v1/batches/{batch_id}/cancel                                 | cancelBatch                  | ✅      | ✅     |
 | GET /v1/models                                                     | listModels                   | ✅      | ✅     |
 | GET /v1/models/{model}                                             | retrieveModel                | ✅      | ✅     |
 | DELETE /v1/models/{model}                                          | deleteModel                  | ✅      | ✅     |
