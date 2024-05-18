@@ -1,4 +1,22 @@
 ## Changelog
+### 8.2.2
+- Assistant (Beta) feature is now available in the main package. Be aware there might still be bugs due to the beta status of the feature and the SDK itself. Please report any issues you encounter.
+- Use `"UseBeta": true` in your config file or `serviceCollection.AddOpenAIService(r => r.UseBeta = true);` or `new OpenAiOptions { UseBeta = true }` in your service registration to enable Assistant features.
+- Expect more frequent breaking changes around the assistant API due to its beta nature.
+- All Assistant endpoints are implemented except for streaming functionality, which will be added soon.
+- The Playground has samples for every endpoint usage, but lacks a complete implementation for the Assistant APIs. Refer to [Assistants overview - OpenAI API](https://platform.openai.com/docs/assistants/overview) for more details.
+- Special thanks to all contributors for making this version possible!
+
+#### Other Changes:
+- Fixed a bug with multiple tools calling in stream mode.
+- Added error handling for streaming.
+- Added usage information for streaming (use `StreamOptions = new(){IncludeUsage = true,}` to get usage information).
+- Added **timestamp_granularities[]** for Create transcription to provide the timestamp of every word.
+
+### 8.1.1
+- Fixed incorrect mapping for batch API error response.
+### 8.1.0
+- Added support for Batch API
 ### 8.0.1
 - Added support for new Models `gpt-4-turbo` and `gpt-4-turbo-2024-04-09` thanks to @ChaseIngersol
 ### 8.0.0
