@@ -1,58 +1,66 @@
-
-| Endpoint                                                            | operationId                  |  Beta  | Master |
-|--------------------------------------------------------------------|------------------------------|---------|--------|
-| POST /v1/chat/completions                                          | createChatCompletion         | ✅      | ✅     |
-| POST /v1/completions                                               | createCompletion             | ✅      | ✅     |
-| POST /v1/images/generations                                        | createImage                  | ✅      | ✅     |
-| POST /v1/images/edits                                              | createImageEdit              | ✅      | ✅     |
-| POST /v1/images/variations                                         | createImageVariation         | ✅      | ✅     |
-| POST /v1/embeddings                                                | createEmbedding              | ✅      | ✅     |
-| POST /v1/audio/speech                                              | createSpeech                 | ✅      | ✅     |
-| POST /v1/audio/transcriptions                                      | createTranscription          | ✅      | ✅     |
-| POST /v1/audio/translations                                        | createTranslation            | ✅      | ✅     |
-| GET /v1/files                                                      | listFiles                    | ✅      | ✅     |
-| POST /v1/files                                                     | createFile                   | ✅      | ✅     |
-| DELETE /v1/files/{file_id}                                         | deleteFile                   | ✅      | ✅     |
-| GET /v1/files/{file_id}                                            | retrieveFile                 | ✅      | ✅     |
-| GET /v1/files/{file_id}/content                                    | downloadFile                 | ✅      | ✅     |
-| POST /v1/fine_tuning/jobs                                          | createFineTuningJob          | ✅      | ✅     |
-| GET /v1/fine_tuning/jobs                                           | listPaginatedFineTuningJobs  | ✅      | ✅     |
-| GET /v1/fine_tuning/jobs/{fine_tuning_job_id}                      | retrieveFineTuningJob        | ✅      | ✅     |
-| GET /v1/fine_tuning/jobs/{fine_tuning_job_id}/events               | listFineTuningEvents         | ✅      | ✅     |
-| POST /v1/fine_tuning/jobs/{fine_tuning_job_id}/cancel              | cancelFineTuningJob          | ✅      | ✅     |
-| GET /v1/fine_tuning/jobs/{fine_tuning_job_id}/checkpoints          | listFineTuningJobCheckpoints | ✅      | ✅     |
-| POST /v1/batches                                                   | createBatch                  | ✅      | ✅     |
-| GET /v1/batches/{batch_id}                                         | retrieveBatch                | ✅      | ✅     |
-| POST /v1/batches/{batch_id}/cancel                                 | cancelBatch                  | ✅      | ✅     |
-| GET /v1/models                                                     | listModels                   | ✅      | ✅     |
-| GET /v1/models/{model}                                             | retrieveModel                | ✅      | ✅     |
-| DELETE /v1/models/{model}                                          | deleteModel                  | ✅      | ✅     |
-| POST /v1/moderations                                               | createModeration             | ✅      | ✅     |
-| GET /v1/assistants                                                 | listAssistants               | ✅      | ❌     |
-| POST /v1/assistants                                                | createAssistant              | ✅      | ❌     |
-| GET /v1/assistants/{assistant_id}                                  | getAssistant                 | ✅      | ❌     |
-| POST /v1/assistants/{assistant_id}                                 | modifyAssistant              | ✅      | ❌     |
-| DELETE /v1/assistants/{assistant_id}                               | deleteAssistant              | ✅      | ❌     |
-| GET /v1/assistants/{assistant_id}/files                            | listAssistantFiles           | ✅      | ❌     |
-| POST /v1/assistants/{assistant_id}/files                           | createAssistantFile          | ✅      | ❌     |
-| GET /v1/assistants/{assistant_id}/files/{file_id}                  | getAssistantFile             | ✅      | ❌     |
-| DELETE /v1/assistants/{assistant_id}/files/{file_id}               | deleteAssistantFile          | ✅      | ❌     |
-| POST /v1/threads                                                   | createThread                 | ✅      | ❌     |
-| GET /v1/threads/{thread_id}                                        | getThread                    | ✅      | ❌     |
-| POST /v1/threads/{thread_id}                                       | modifyThread                 | ❌      | ❌     |
-| DELETE /v1/threads/{thread_id}                                     | deleteThread                 | ✅      | ❌     |
-| POST /v1/threads/runs                                              | createThreadAndRun           | ❌      | ❌     |
-| GET /v1/threads/{thread_id}/runs                                   | listRuns                     | ❌      | ❌     |
-| POST /v1/threads/{thread_id}/runs                                  | createRun                    | ✅      | ❌     |
-| GET /v1/threads/{thread_id}/runs/{run_id}                          | getRun                       | ✅      | ❌     |
-| POST /v1/threads/{thread_id}/runs/{run_id}                         | modifyRun                    | ❌      | ❌     |
-| POST /v1/threads/{thread_id}/runs/{run_id}/submit_tool_outputs     | submitToolOuputsToRun        | ✅      | ❌     |
-| POST /v1/threads/{thread_id}/runs/{run_id}/cancel                  | cancelRun                    | ✅      | ❌     |
-| GET /v1/threads/{thread_id}/runs/{run_id}/steps                    | listRunSteps                 | ❌      | ❌     |
-| GET /v1/threads/{thread_id}/runs/{run_id}/steps/{step_id}          | getRunStep                   | ❌      | ❌     |
-| GET /v1/threads/{thread_id}/messages                               | listMessages                 | ✅      | ❌     |
-| POST /v1/threads/{thread_id}/messages                              | createMessage                | ✅      | ❌     |
-| GET /v1/threads/{thread_id}/messages/{message_id}                  | getMessage                   | ❌      | ❌     |
-| POST /v1/threads/{thread_id}/messages/{message_id}                 | modifyMessage                | ❌      | ❌     |
-| GET /v1/threads/{thread_id}/messages/{message_id}/files            | listMessageFiles             | ❌      | ❌     |
-| GET /v1/threads/{thread_id}/messages/{message_id}/files/{file_id}  | getMessageFile               | ❌      | ❌     |
+| Endpoint                                                           | operationId                           | Ready        |
+|--------------------------------------------------------------------|---------------------------------------|---------------|
+| POST /chat/completions                                             | createChatCompletion                  | ✅(stream✅) |
+| POST /completions                                                  | createCompletion                      | ✅(stream✅) |
+| POST /images/generations                                           | createImage                           | ✅           |
+| POST /images/edits                                                 | createImageEdit                       | ✅           |
+| POST /images/variations                                            | createImageVariation                  | ✅           |
+| POST /embeddings                                                   | createEmbedding                       | ✅           |
+| POST /audio/speech                                                 | createSpeech                          | ✅           |
+| POST /audio/transcriptions                                         | createTranscription                   | ✅           |
+| POST /audio/translations                                           | createTranslation                     | ✅           |
+| GET /files                                                         | listFiles                             | ✅           |
+| POST /files                                                        | createFile                            | ✅           | 
+| DELETE /files/{file_id}                                            | deleteFile                            | ✅           |
+| GET /files/{file_id}                                               | retrieveFile                          | ✅           |
+| GET /files/{file_id}/content                                       | downloadFile                          | ✅           |
+| POST /fine_tuning/jobs                                             | createFineTuningJob                   | ✅           |
+| GET /fine_tuning/jobs                                              | listPaginatedFineTuningJobs           | ✅           |
+| GET /fine_tuning/jobs/{fine_tuning_job_id}                         | retrieveFineTuningJob                 | ✅           |
+| GET /fine_tuning/jobs/{fine_tuning_job_id}/events                  | listFineTuningEvents                  | ✅           |
+| POST /fine_tuning/jobs/{fine_tuning_job_id}/cancel                 | cancelFineTuningJob                   | ✅           |
+| GET /fine_tuning/jobs/{fine_tuning_job_id}/checkpoints             | listFineTuningJobCheckpoints          | ✅           |
+| GET /models                                                        | listModels                            | ✅           |
+| GET /models/{model}                                                | retrieveModel                         | ✅           |
+| DELETE /models/{model}                                             | deleteModel                           | ✅           |
+| POST /moderations                                                  | createModeration                      | ✅           |
+| GET /assistants                                                    | listAssistants                        | ✅           |
+| POST /assistants                                                   | createAssistant                       | ✅           |
+| GET /assistants/{assistant_id}                                     | getAssistant                          | ✅           |
+| POST /assistants/{assistant_id}                                    | modifyAssistant                       | ✅           |
+| DELETE /assistants/{assistant_id}                                  | deleteAssistant                       | ✅           |
+| POST /threads                                                      | createThread                          | ✅           |
+| GET /threads/{thread_id}                                           | getThread                             | ✅           |
+| POST /threads/{thread_id}                                          | modifyThread                          | ✅           |
+| DELETE /threads/{thread_id}                                        | deleteThread                          | ✅           |
+| GET /threads/{thread_id}/messages                                  | listMessages                          | ✅           |
+| POST /threads/{thread_id}/messages                                 | createMessage                         | ✅           |
+| GET /threads/{thread_id}/messages/{message_id}                     | getMessage                            | ✅           |
+| POST /threads/{thread_id}/messages/{message_id}                    | modifyMessage                         | ✅           |
+| DELETE /threads/{thread_id}/messages/{message_id}                  | deleteMessage                         | ✅           |
+| POST /threads/runs                                                 | createThreadAndRun                    | ✅(stream❌) |
+| GET /threads/{thread_id}/runs                                      | listRuns                              | ✅           | 
+| POST /threads/{thread_id}/runs                                     | createRun                             | ✅(stream❌) |
+| GET /threads/{thread_id}/runs/{run_id}                             | getRun                                | ✅           |
+| POST /threads/{thread_id}/runs/{run_id}                            | modifyRun                             | ✅           |
+| POST /threads/{thread_id}/runs/{run_id}/submit_tool_outputs        | submitToolOuputsToRun                 | ✅(stream❌) |
+| POST /threads/{thread_id}/runs/{run_id}/cancel                     | cancelRun                             | ✅           |
+| GET /threads/{thread_id}/runs/{run_id}/steps                       | listRunSteps                          | ✅           |
+| GET /threads/{thread_id}/runs/{run_id}/steps/{step_id}             | getRunStep                            | ✅           |
+| GET /vector_stores                                                 | listVectorStores                      | ✅           |
+| POST /vector_stores                                                | createVectorStore                     | ✅           |
+| GET /vector_stores/{vector_store_id}                               | getVectorStore                        | ✅           |
+| POST /vector_stores/{vector_store_id}                              | modifyVectorStore                     | ✅           |
+| DELETE /vector_stores/{vector_store_id}                            | deleteVectorStore                     | ✅           |
+| GET /vector_stores/{vector_store_id}/files                         | listVectorStoreFiles                  | ✅           |
+| POST /vector_stores/{vector_store_id}/files                        | createVectorStoreFile                 | ✅           |
+| GET /vector_stores/{vector_store_id}/files/{file_id}               | getVectorStoreFile                    | ✅           |
+| DELETE /vector_stores/{vector_store_id}/files/{file_id}            | deleteVectorStoreFile                 | ✅           |
+| POST /vector_stores/{vector_store_id}/file_batches                 | createVectorStoreFileBatch            | ✅           |
+| GET /vector_stores/{vector_store_id}/file_batches/{batch_id}       | getVectorStoreFileBatch               | ✅           |
+| POST /vector_stores/{vector_store_id}/file_batches/{batch_id}/cancel| cancelVectorStoreFileBatch           | ✅           |
+| GET /vector_stores/{vector_store_id}/file_batches/{batch_id}/files | listFilesInVectorStoreBatch           | ✅           |
+| POST /batches                                                      | createBatch                           | ✅           |
+| GET /batches                                                       | listBatches                           | ✅           |
+| GET /batches/{batch_id}                                            | retrieveBatch                         | ✅           |
+| POST /batches/{batch_id}/cancel                                    | cancelBatch                           | ✅           |
