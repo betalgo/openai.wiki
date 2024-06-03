@@ -1,4 +1,13 @@
 ## Changelog
+### 8.3.0
+- Updated Assistant tests, added sample for CreateMessageWithImage
+- Azure Assistant endpoints are updated since documentation reference still earlier version (Assistant v1). I am not sure if Azure supports all Assistant v2 features. So, feedback is much appreciated.
+- Fixed error handling and response parsing for audio transcription result in text mode.
+- Fixed Culture issue for number conversions (Audio Temperature and Image N)
+- Removed file_ids from Create Assistant
+- Added Support for Chat LogProbs
+- Fixed File_Id Typo in file VisionImageUrl
+- Updated File purpose enum list
 ### 8.2.2
 - Assistant (Beta) feature is now available in the main package. Be aware there might still be bugs due to the beta status of the feature and the SDK itself. Please report any issues you encounter.
 - Use `"UseBeta": true` in your config file or `serviceCollection.AddOpenAIService(r => r.UseBeta = true);` or `new OpenAiOptions { UseBeta = true }` in your service registration to enable Assistant features.
