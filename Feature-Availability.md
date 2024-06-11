@@ -38,12 +38,12 @@
 | GET /threads/{thread_id}/messages/{message_id}                     | getMessage                            | ✅           |
 | POST /threads/{thread_id}/messages/{message_id}                    | modifyMessage                         | ✅           |
 | DELETE /threads/{thread_id}/messages/{message_id}                  | deleteMessage                         | ✅           |
-| POST /threads/runs                                                 | createThreadAndRun                    | ✅(stream❌) |
+| POST /threads/runs                                                 | createThreadAndRun                    | ✅(stream✅) |
 | GET /threads/{thread_id}/runs                                      | listRuns                              | ✅           | 
-| POST /threads/{thread_id}/runs                                     | createRun                             | ✅(stream❌) |
+| POST /threads/{thread_id}/runs                                     | createRun                             | ✅(stream✅) |
 | GET /threads/{thread_id}/runs/{run_id}                             | getRun                                | ✅           |
 | POST /threads/{thread_id}/runs/{run_id}                            | modifyRun                             | ✅           |
-| POST /threads/{thread_id}/runs/{run_id}/submit_tool_outputs        | submitToolOuputsToRun                 | ✅(stream❌) |
+| POST /threads/{thread_id}/runs/{run_id}/submit_tool_outputs        | submitToolOuputsToRun                 | ✅(stream✅) |
 | POST /threads/{thread_id}/runs/{run_id}/cancel                     | cancelRun                             | ✅           |
 | GET /threads/{thread_id}/runs/{run_id}/steps                       | listRunSteps                          | ✅           |
 | GET /threads/{thread_id}/runs/{run_id}/steps/{step_id}             | getRunStep                            | ✅           |
