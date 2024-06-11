@@ -1,4 +1,7 @@
 ## Changelog
+### 8.4.0
+- Added Stream support for submitToolOutputsToRun, createRun, and createThreadAndRun
+- With this update, we are now in sync with OpenAI's latest API changes. We shouldn't have any missing features as of now. 🎉
 ### 8.3.0
 - Updated Assistant tests, added sample for CreateMessageWithImage
 - Azure Assistant endpoints are updated since documentation reference still earlier version (Assistant v1). I am not sure if Azure supports all Assistant v2 features. So, feedback is much appreciated.
