@@ -1,4 +1,9 @@
 ## Changelog
+### 8.6.0
+- Fixed Azure Assistant URLs.
+- Updated library logo.
+- Added support for tool resources in Assistant response.
+
 ### 8.5.1
 - Introduced `IsDelta` into BaseResponseModel, which can help to determine if incoming data is part of the delta.
 ### 8.5.0
