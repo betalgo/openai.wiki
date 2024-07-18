@@ -1,4 +1,6 @@
 ## Changelog
+### 8.6.1
+- Updated Models with new GPT-4o mini model.
 ### 8.6.0
 - Fixed Azure Assistant URLs.
 - Updated library logo.
