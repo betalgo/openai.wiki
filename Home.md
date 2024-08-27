@@ -21,6 +21,7 @@
 * [Function Calling](Function-Calling) 
 * [Moderation](Moderation)
 * [Whisper](Whisper)
+* [Structured Outputs](Structured-Outputs)
 * [Tokenizer-GPT3](Tokenizer)
 * [Rate limit](Rate-limit)
 * [Proxy](Proxy)
