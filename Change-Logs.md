@@ -2,11 +2,14 @@
 ### 8.7.0
 - Added Support for o1 reasing models (`o1-mini` and `o1-preview`). 
 - Added `MaxCompletionTokens` for `chat completions`.
+- Added support for `ParallelToolCalls` for `chat completions`.
+- Added support for `ServiceTier` for `chat completions`.
 - Added support for `ChunkingStrategy` in `Vector Store` and `Vector Store Files`.
 - Added support for `Strict` in `ToolDefinition`.
 - Added support for `MaxNumberResults` and `RankingOptions` for `FileSearchTool`.
 - Added support for `ReasoningTokens` for `token usage`.
 - Added support for `ResponseFormatOneOfType` for `AssistantResponse.cs`.
+
 ### 8.6.2
 - Added support for Structured Outputs, here is the link for samples: [Wiki, Structured Outputs ](https://github.com/betalgo/openai/wiki/Structured-Outputs)
 ### 8.6.1
