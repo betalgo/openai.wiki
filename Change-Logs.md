@@ -1,4 +1,6 @@
 ## Changelog
+### 8.7.1 
+- moved `strict ` paremeter from `ToolDefinition` to `FunctionDefinition`
 ### 8.7.0
 - Added Support for o1 reasing models (`o1-mini` and `o1-preview`). 
 - Added `MaxCompletionTokens` for `chat completions`.
