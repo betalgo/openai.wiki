@@ -3,7 +3,7 @@
 Check out our [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@Betalgo) channel
 
 [Feature-Availability](Feature-Availability)  
-[Migration-Guides-(mostly-for-breaking-changes)](Migration-Guides-(mostly-for-breaking-changes))    
+[Migration Guides for Breaking Changes](Migration-Guides-for-breaking-changes)    
 ### Getting Started
 * [Init](Init)
 * [Models Explained](Models-explained)
