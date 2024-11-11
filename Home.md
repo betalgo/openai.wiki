@@ -2,6 +2,7 @@
 
 Check out our [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@Betalgo) channel
 
+
 [Feature-Availability](Feature-Availability)  
 [Migration Guides for Breaking Changes](Migration-Guides-for-breaking-changes)    
 ### Getting Started
@@ -9,6 +10,7 @@ Check out our [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?sty
 * [Models Explained](Models-explained)
 * [Working with Multiple Instances](Working-with-Multiple-Instances)
 ### OpenAI Endpoints
+* [Realtime](realtime)
 * [Chat GPT](Chat-GPT)
 * [Chat GPT-4](Chat-GPT)
 * [Azure OpenAI](Azure-OpenAI)
