@@ -1,3 +1,4 @@
+```csharp
 using System.Text.Json;
 using Betalgo.Ranul.OpenAI.Managers;
 using Betalgo.Ranul.OpenAI.ObjectModels.RealtimeModels;
@@ -360,3 +361,4 @@ public class RealtimeAudioExample : IDisposable
         public string unit { get; set; }        // Optional: celsius or fahrenheit
     }
 }
+```
