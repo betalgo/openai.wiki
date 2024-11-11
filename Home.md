@@ -10,7 +10,7 @@ Check out our [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?sty
 * [Models Explained](Models-explained)
 * [Working with Multiple Instances](Working-with-Multiple-Instances)
 ### OpenAI Endpoints
-* [Realtime](realtime)
+* [Realtime](realtime) ✨
 * [Chat GPT](Chat-GPT)
 * [Chat GPT-4](Chat-GPT)
 * [Azure OpenAI](Azure-OpenAI)
