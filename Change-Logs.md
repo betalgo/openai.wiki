@@ -1,4 +1,8 @@
 ## Changelog
+### 9.0.1
+- Message list now accept RunId
+- Upgraded to Microsoft.Extensions.AI version 9.0.1, which resolves the "Method not found: '!!0" error when used alongside other SDKs with different versions.
+
 ### 9.0.0
 - .NET 9 support added.
 - ⚠️ Support for .NET 6 and .NET 7 has ended.
