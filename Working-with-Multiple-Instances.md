@@ -9,14 +9,14 @@ public class MyOpenAIService : OpenAIService
 {
     public const string SettingKey = "MyOpenAIService";
     [ActivatorUtilitiesConstructor]
-    public MyOpenAIService(HttpClient httpClient, IOptionsSnapshot<OpenAiOptions> settings) : base(settings.Get(SettingKey),httpClient){}
+    public MyOpenAIService(HttpClient httpClient, IOptionsMonitor<OpenAiOptions> settings) : base(settings.Get(SettingKey),httpClient){}
     public MyOpenAIService(OpenAiOptions settings, HttpClient? httpClient = null) : base(settings, httpClient){}
 }
 public class MyAzureOpenAIService : OpenAIService
 {
     public const string SettingKey = "MyAzureOpenAIService";
     [ActivatorUtilitiesConstructor]
-    public MyAzureOpenAIService(HttpClient httpClient, IOptionsSnapshot<OpenAiOptions> settings) : base(settings.Get(SettingKey),httpClient){}
+    public MyAzureOpenAIService(HttpClient httpClient, IOptionsMonitor<OpenAiOptions> settings) : base(settings.Get(SettingKey),httpClient){}
     public MyAzureOpenAIService(OpenAiOptions settings, HttpClient? httpClient = null) : base(settings, httpClient){}
 }
 ```
